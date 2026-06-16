@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Warna Dasar Ungu Terang -->
+    <item>
+        <color android:color="#7D12FF" />
+    </item>
+
+    <!-- 2. Motif Logo Tangan Kanan Bawah (Asli Transparan & Terang) -->
+    <item
+        android:drawable="@drawable/logo_kuy_transparan"
+        android:gravity="bottom|end"
+        android:alpha="0.35"
+        android:width="260dp"
+        android:height="260dp"
+        android:bottom="-40dp"
+        android:right="-40dp" />
+
+    <!-- 3. Motif Logo Tangan Kecil Kiri Atas -->
+    <item
+        android:drawable="@drawable/logo_kuy_transparan"
+        android:gravity="top|start"
+        android:alpha="0.25"
+        android:width="140dp"
+        android:height="140dp"
+        android:top="-30dp"
+        android:left="-30dp" />
+
+</layer-list>

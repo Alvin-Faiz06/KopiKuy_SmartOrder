@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Gambar Logo KopiKuy -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/kopi"
+            android:layout_gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Judul Aplikasi -->
+        <TextView
+            android:text="☕ KopiKuy SmartOrder"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:textAlignment="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Pilih dan sesuaikan pesanan mood-mu!"
+            android:textAlignment="center"
+            android:textColor="#757575"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Input Nama Pelanggan -->
+        <EditText
+            android:id="@+id/etNama"
+            android:hint="Masukkan Nama Kamu"
+            android:padding="14dp"
+            android:background="#F5F5F5"
+            android:textColor="#212121"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName"/>
+
+        <!-- === KATEGORI: COFFEE === -->
+        <TextView
+            android:text="Coffee Menu:"
+            android:layout_marginTop="18dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#3F51B5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnSigKuy"
+                android:text="Signature #KUY"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnSigYuk"
+                android:text="Signature #YUK"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnAmericano"
+                android:text="Americano"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnCoffeeLatte"
+                android:text="Coffee Latte"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHazelnutLatte"
+            android:text="Hazelnut Latte"
+            android:textSize="12sp"
+            android:layout_marginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- === KATEGORI: NON-COFFEE === -->
+        <TextView
+            android:text="Non-Coffee Menu:"
+            android:layout_marginTop="16dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#E91E63"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnButterscotch"
+                android:text="Butterscotch"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnCottonCandy"
+                android:text="Cotton Candy"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnChocolate"
+                android:text="Chocolate"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnGreentea"
+                android:text="Greentea"
+                android:textSize="12sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnRedVelvet"
+            android:text="Red Velvet"
+            android:textSize="12sp"
+            android:layout_marginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- === DESKRIPSI DINAMIS PRODUK === -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_marginTop="18dp"
+            android:padding="12dp"
+            android:background="#FFF9C4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="✨ Detail Rasa:"
+                android:textStyle="bold"
+                android:textColor="#F57F17"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/tvDeskripsi"
+                android:text="Pilih menu di atas untuk melihat detail racikan rahasia kami."
+                android:textColor="#5D4037"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- === PENGATUR QUANTITY (JUMLAH) === -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="18dp"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Jumlah Pesanan:"
+                android:textStyle="bold"
+                android:textColor="#212121"
+                android:textSize="15sp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinus"
+                android:text="-"
+                android:textSize="18sp"
+                android:layout_width="45dp"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/tvKuantitas"
+                android:text="1"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#212121"
+                android:layout_marginHorizontal="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlus"
+                android:text="+"
+                android:textSize="18sp"
+                android:layout_width="45dp"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- === RINGKASAN TOTAL HARGA === -->
+        <TextView
+            android:id="@+id/tvTotalHarga"
+            android:text="Total: Rp 17.000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF5722"
+            android:layout_marginTop="14dp"
+            android:layout_gravity="end"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- === TOMBOL UTAMA (PROSES DAN BAYAR TERPISAH) === -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnPesan"
+                android:text="Konfirmasi Pesan"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnBayar"
+                android:text="Bayar Sekarang"
+                android:backgroundTint="#9E9E9E"
+                android:textColor="#FFFFFF"
+                android:enabled="false"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <!-- Garis Pemisah (Perbaikan dari error tag hr) -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginTop="20dp"/>
+
+        <!-- === AREA KONTROL STATUS === -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:text="Status: Belum ada pesanan"
+            android:layout_marginTop="14dp"
+            android:textSize="15sp"
+            android:textColor="#424242"
+            android:textAlignment="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnCekStatus"
+            android:text="Cek Status Pesanan"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027372828456",
+    "project_id": "kopikuy-smartorder",
+    "storage_bucket": "kopikuy-smartorder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027372828456:android:a3b406d9f3bd19c8a0f21d",
+        "android_client_info": {
+          "package_name": "com.example.kopikuysmartorder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkiupojmBkJsXiWC4_7hA6gcman2peUNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
